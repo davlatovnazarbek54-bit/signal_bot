@@ -1,7 +1,7 @@
 import json,os,time,urllib.parse as up,urllib.request as ur
 OK=["BTCUSDT","ETHUSDT","SOLUSDT"]
 S=OK+["BNBUSDT","XRPUSDT","ADAUSDT","DOGEUSDT","AVAXUSDT","LINKUSDT","DOTUSDT","LTCUSDT","TRXUSDT","NEARUSDT"]
-TK=os.getenv("TG_TOKEN","");CH=os.getenv("TG_CHAT_ID","")
+TK=os.getenv("TG_TOKEN","").strip();CH=os.getenv("TG_CHAT_ID","").strip()
 MAN=os.getenv("GITHUB_EVENT_NAME")=="workflow_dispatch"
 def get(s):
     err=None
